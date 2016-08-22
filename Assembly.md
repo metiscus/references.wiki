@@ -1,6 +1,3 @@
-# Introduction
-This is a curated list of references I have found interesting in my daily work as a programmer. I hope that others will find it useful. In general I prefer to link to a semi-permanent copy of each reference. In some cases I have linked to resources stored within this repo because I could not find a non-ephemeral source.
-
 # Assembly
 ## Intel
 * Intel Assembly Manual (PDF) - http://www.intel.com/content/www/us/en/processors/architectures-software-developer-manuals.html
