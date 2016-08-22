@@ -32,3 +32,7 @@ Note that any of the links to standards documents labeled as Draft are actually 
 ### GNU GDB
 * [Main Site] (https://www.gnu.org/software/gdb/)
 * [Documentation (Pdf)] (https://www.gnu.org/software/gdb/documentation/)
+
+## Grammars
+* [C89 Lex Specification](http://www.lysator.liu.se/c/ANSI-C-grammar-l.html)
+* [C89 Yacc Specification](http://www.lysator.liu.se/c/ANSI-C-grammar-y.html)
