@@ -8,6 +8,9 @@
 * [Main Site](https://gcc.gnu.org/)
 * [Documentation (Online, Pdf)](https://gcc.gnu.org/onlinedocs/)
 
+## Intel C Compiler
+* [Main Site](https://software.intel.com/en-us/c-compilers)
+
 ### Microsoft Visual Studio
 * [Main Site](http://visualstudio.com)
 
