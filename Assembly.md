@@ -24,6 +24,14 @@
 
 ## Books
 * [Art Of Assembly Language (Paid)] (https://www.nostarch.com/assembly2.htm)
+* [x86 Assembly (wikibooks)] (https://en.wikibooks.org/wiki/X86_Assembly)
+* [x86 Disassembly (wikibooks)] (https://en.wikibooks.org/wiki/X86_Disassembly)
+
+
+## Disassembly Tools
+* [Ollydbg (Shareware)] (http://www.ollydbg.de/)
+* [radare] (http://www.radare.org/r/)
+* [evans debugger] (https://github.com/eteran/edb-debugger)
 
 ## Tutorials
 * [Windows Assembly Programming Tutorial (PDF)] (https://www-s.acm.illinois.edu/sigwin/old/workshops/winasmtut.pdf)
