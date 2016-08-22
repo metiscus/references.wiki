@@ -7,6 +7,7 @@
 ### GNU GCC
 * [Main Site](https://gcc.gnu.org/)
 * [Documentation (Online, Pdf)](https://gcc.gnu.org/onlinedocs/)
+* [Cheat Sheet (Pdf)](http://darkdust.net/index.php/writings/gdb)
 
 ## Intel C Compiler
 * [Main Site](https://software.intel.com/en-us/c-compilers)
