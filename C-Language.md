@@ -23,6 +23,9 @@
 * [Main Site] (http://lldb.llvm.org/)
 * [Tutorial (Online)] (http://lldb.llvm.org/tutorial.html)
 
+## Documentation
+* [GNU C Library Reference](https://www.gnu.org/software/libc/manual/pdf/libc.pdf)
+
 ### GNU GDB
 * [Main Site] (https://www.gnu.org/software/gdb/)
 * [Documentation (Pdf)] (https://www.gnu.org/software/gdb/documentation/)
